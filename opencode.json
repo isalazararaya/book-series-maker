@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [".opencode/AGENTS.md"],
+  "command": {
+    "series-workflow": {
+      "description": "Display all Series Foundation phases, agents, and how to invoke them",
+      "template": "Display the complete Series Foundation workflow reference. Show:\n\n1. All phases in order (1, 1b, 2, 3, 4, 5a, 5b, 5c, 6, 7) with their purpose, estimated time, and the @agent-name to invoke\n2. For each agent, show what input it needs (which file to read) and what output it produces\n3. Note which phases are sequential and which can be done in parallel (Phase 5a/5b/5c)\n4. Show the recommended trope validation and archetype selection steps within genre-research\n5. Remind how to navigate child sessions in Desktop (how to return to parent conversation)\n\nFormat this as a clear reference card. Do NOT execute any phase - just display the information."
+    }
+  }
+}
